@@ -1,0 +1,10 @@
+third_party/
+build*/
+firmware/
+*.wav
+ready/*
+gui/tex/
+__pycache__/
+*.log
+!ready/install.ps1
+private/
